@@ -1,6 +1,6 @@
 Welcome to the myChannel wiki!
 
-2015년.. web과 좀 더 친해져보고자 시작한 프로젝트 
+2015년 9월.. web과 좀 더 친해져보고자 시작한 프로젝트 
 (모든게 서툴었지만 혼자 재밌게 꽁냥거린 프로젝트였다)
 
 ### Channel Page
